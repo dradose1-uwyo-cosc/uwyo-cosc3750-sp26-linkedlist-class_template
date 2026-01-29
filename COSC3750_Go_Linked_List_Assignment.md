@@ -6,6 +6,9 @@
 
 This assignment uses **multiple Go files** organized into **two packages**. Understanding how Go organizes code into directories and packages is essential for completing the assignment correctly.
 
+Here is the Go documentation on getting started: https://go.dev/doc/tutorial/getting-started
+
+Rember, run this on your Linux VM or the CS Lab Machines before submission. 
 ---
 
 ### Directory Structure for This Assignment
